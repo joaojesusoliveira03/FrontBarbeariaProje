@@ -1,0 +1,296 @@
+header {
+
+    background-color:  rgb(53, 50, 54)
+;
+    padding:  20px 0;
+    color: rgb(98, 98, 98);
+
+}
+.caixa h1 img{
+    width: 25% ;
+}
+.caixa {
+   
+     position: relative;
+    width: 940px;/*tamanho recomendado*/
+    margin:0 auto;/* 0 pra cima e baixo e auto para os lados*/
+
+
+}
+nav {
+    position: absolute;
+    top: 110px; /*distância do topo*/
+    right: 0; /*distancia da margem direita*/
+    color: rgb(25, 43, 145);
+    
+}
+
+nav li{
+    display: inline; 
+   text-transform: uppercase; 
+   /*letras maiusculas*/
+   margin:0 0 0 15px; /* margem externa*/
+   /* topo, direita, baixo, esquerda*/
+   padding: 2px;
+    
+}
+nav a{
+color: rgb(129, 137, 185);
+font-weight: bold;
+font-size: 23px; 
+text-decoration: none;
+ 
+
+}
+/* :hover--> comportamento de 
+quando passa mouse por cima*/
+nav a:hover{
+    color:#f7f4f4;
+    transition: 0.4s all ease;
+     /*Define a duração da transição */
+   
+}
+
+.produtos {
+    text-align: center;
+   width: 940px;
+
+
+   margin: 0 auto;   
+   padding: 50px 0;
+}  
+
+.produtosl1 {
+    
+	display: inline-block;
+    text-align: center;
+    width: 30%; 
+    vertical-align:top; 
+    padding: 10%;
+    margin: 0 1.5%; 
+    padding: 30px 20px;
+    box-sizing: border-box;  
+    border: 4px solid rgb(0, 0, 0);
+    border-radius: 10px;
+        color: rgb(0, 0, 0)
+}
+.produtosl1:hover {
+    /* troca cor da borda*/
+    border-color: rgb(18, 15, 19)
+    transition 0.9s all ease;
+    
+
+}
+/* :active comportamento quando mouse
+for clicado*/
+.produtosl1:active{
+    border-color: rgb(47, 8, 224);
+    
+}
+/* quando mause passar 
+por cima vai alterar a fonte h2*/
+.produtosl1:hover h2{
+    font-size: 35px;
+    transition: 0.9s all ease;
+}
+
+
+
+ .produtos h2 {
+    font-size:26px ;
+    font-weight: bolder;
+    /* font - weigth = espessura da fonte*/
+    /* - font-weight: bold; → Deixa a fonte em negrito.*/
+
+}
+.descricao {
+    font-size: 18px;
+}
+.preco {
+    font-size: 20px;
+    font-weight: bolder ;
+    margin-top: 10px;
+    
+}
+
+footer {
+    text-align: center;
+    /* colocar imagem de fundo*/
+    background: url("img/bg.jpg");
+    padding: 35px;
+}
+
+.copyright{
+    color:rgb(248, 243, 243);
+    font-size: 10px;
+}
+
+form{
+   
+    margin: 0 auto; 
+     padding: 40px 0;
+  
+}
+
+form label, form p{
+     margin: 0 auto;
+    display:block;
+   font-size:20px;
+   margin:0 0 8px 0;
+
+}
+.class-input {
+    display:block;
+    margin: 0 0 20px 0;
+    padding: 10px 25px;
+    /*10px cima e baixo 25px lado botão enviar*/
+    width: 50%;
+    /*largura do campo de envio*/
+}
+.checkbox{
+    padding:20px 0;
+}
+
+
+.enviar {
+    width: 40%;                  /* Define a largura do botão como 40% do elemento pai */
+    padding: 15px 0;             /* Espaçamento interno: 15px em cima e embaixo, 0 nas laterais */
+    background-color: rgb(185, 47, 42); /* Cor de fundo em tom laranja/salmão */
+    color: white;                /* Cor do texto: branco */
+    font-weight: bold;           /* Deixa o texto em negrito */
+    font-size: 19px;             /* Tamanho da fonte: 19 pixels */
+    border-radius: 5px; /* border-radius: 5px;*/
+    border:none; /*remove borda*/
+   transition: 0.4s all ;/*Suaviza a  mudança quando mouse passa por cima.*/
+    
+}
+
+.enviar:hover{
+    background-color: rgb(0, 255, 55) ;
+    transform:scale(1.01);
+    /* Aumenta o elemento em 1% do seu tamanho original */
+   
+}
+
+
+table {
+    /* Define as margens externas da tabela na ordem: TOP, RIGHT, BOTTOM, LEFT */
+    margin: 20px 0 40px 0; 
+    /* 20px em cima, 0 à direita, 40px embaixo, 0 à esquerda */
+}
+
+thead {
+    /* Define a cor de fundo da seção de cabeçalho da tabela */
+    background-color: #272525; /* Um tom de cinza escuro */
+    /* Define a cor do texto dentro do cabeçalho da tabela */
+    color: rgb(138, 188, 238); /* Um tom de azul bem claro */
+    /* Torna o texto dentro do cabeçalho da tabela em negrito */
+    font-weight: bold; 
+}
+
+td, th {    /* Define uma borda de 1 pixel sólida e preta
+     para todas as células de dados e de cabeçalho */
+    border: 1px solid black;
+    /* Define o preenchimento interno das células: 
+    10px no TOP/BOTTOM e 8px no LEFT/RIGHT */
+    padding: 10px 8px; 
+}
+
+.imagembeneficios{
+    width: 60%s;
+    transition: 300ms;
+    box-shadow: #000000;
+}
+
+.imagensbeneficios:hover{
+    opacity: 0.8;
+}
+
+.mapa {
+  padding: 2em 0;
+  text-align: center;
+  background-image:linear-gradient(rgb(53, 50, 54), #ffffff);
+}
+
+.mapa-conteudo{
+    width: 940px;
+    margin: 0 auto;
+}
+
+.mapa p {
+  margin: 0 0 2em 0; 
+  text-align: center;
+}
+
+.video{
+    width: 500px;
+    margin: 1em auto;
+}
+
+.titulo-centralizado{
+    text-align: center;
+    font-size: 2em;
+    margin:0 0 1em 0 ;
+    clear: left;
+}
+
+.utensilios{
+    width: 120px;
+    float: left;
+    margin: 0 20px 20px 0;
+}
+
+.principal{
+    padding:3em 0;
+    background-color: #353236;
+    color: #ffffff;
+}
+
+.principal-interno{
+    width: 940px;
+    margin: 0 auto; 
+}
+
+.principal p {
+    margin: 0 0 1em 0;
+}
+
+.principal strong{
+    font-weight: bold;
+}
+
+.principal em{
+    font-size: italic;
+}
+
+.beneficio{
+    padding: 3em 0;
+    background: #000000; 
+}
+
+.conteudo-beneficios{
+    margin: 0 auto;
+    width: 640px;
+}
+
+.itens{
+    line-height: 1.5;
+}
+
+.itens:before{
+    content:"✯"
+}
+
+.botao:hover{
+    opacity: 0.7;
+}
+
+.formulario{
+    background-color:#fff;
+    padding: 40px;
+    margin: 40px auto;
+    width: 60%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px;
+}
